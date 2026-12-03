@@ -67,8 +67,7 @@ class ST13ImeService : InputMethodService() {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
         }
-        scroll.addView(letterColumn, ScrollView.LayoutParams(-1, -2))
-
+scroll.addView(letterColumn, LinearLayout.LayoutParams(-1, -2))
         functionColumn = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
