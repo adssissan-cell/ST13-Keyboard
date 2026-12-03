@@ -121,7 +121,7 @@ class ST13ImeService : InputMethodService() {
             row.forEach { key ->
 
                 rowView.addView(
-                    makeKey(key) { commit(key) },
+makeKey(key, { commit(key) }),
                     LinearLayout.LayoutParams(0, -1, 1f).apply {
                         setMargins(dp(2), dp(2), dp(2), dp(2))
                     }
